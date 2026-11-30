@@ -1,5 +1,9 @@
 <h2>🇦🇺🎓 UniSQ Courses Workshops 課程實作</h2>
 
+[Cloud Security (雲端安全)]
+- <b>[Post-Incident Cloud Risk Register: Lessons Learned from the Code Spaces Breach](https://github.com/AlmostNeverDone/GRC101) <br/>
+  雲端事件後風險登錄表：Code Spaces 入侵事件的經驗教訓</b>
+<br/>
 
 [Digital Forensics (數位取證)]
 - <b>[Forensic Disk Imaging with Raw Acquisition (ProDiscover)](https://github.com/AlmostNeverDone/DF102) <br/>
