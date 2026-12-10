@@ -1,5 +1,10 @@
 <h2>🇦🇺🎓 UniSQ Courses Workshops 課程實作</h2>
 
+[Network Security Management (網路安全管理)]
+- <b>[Creating a Certificate Authority for Web Server Security](https://github.com/AlmostNeverDone/NS106) <br/>
+  建立用於 Web Server 安全性的憑證授權中心</b>
+<br/>
+
 [Cloud Security (雲端安全)]
 - <b>[Post-Incident Cloud Risk Register: Lessons Learned from the Code Spaces Breach](https://github.com/AlmostNeverDone/GRC101) <br/>
   雲端事件後風險登錄表：Code Spaces 入侵事件的經驗教訓</b>
