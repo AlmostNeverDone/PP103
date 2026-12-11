@@ -74,7 +74,8 @@
 
 <h2>Reference 參考</h2>
 
-* [UniSQ] [CSC6711 Cloud Security](https://handbook-guide.unisq.edu.au/course/2026/CSC6711)<br/>
+* [UniSQ] [CSC6370 - Network Security Management](https://handbook-guide.unisq.edu.au/course/2026/CSC6370)<br/>
+* [UniSQ] [CSC6711 - Cloud Security](https://handbook-guide.unisq.edu.au/course/2026/CSC6711)<br/>
 * [UniSQ] [CIS6708 - Digital Forensics](https://handbook-guide.unisq.edu.au/course/2026/CIS6708)<br/>
 * [UniSQ] [CSC6101 - Penetration Testing](https://handbook-guide.unisq.edu.au/course/2026/CSC6101)<br/>
 * [UniSQ] [CSC8520 - Securing Networks](https://handbook-guide.unisq.edu.au/course/2025/CSC8520)<br/>
