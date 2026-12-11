@@ -1,6 +1,8 @@
 <h2>🇦🇺🎓 UniSQ Courses Workshops 課程實作</h2>
 
 [Network Security Management (網路安全管理)]
+- <b>[Implementing and Testing HTTPS with the Apache Web Server](https://github.com/AlmostNeverDone/NS201) <br/>
+  在 Apache Web Server 上實作與測試 HTTPS</b>
 - <b>[Creating a Certificate Authority for Web Server Security](https://github.com/AlmostNeverDone/NS106) <br/>
   建立用於 Web Server 安全性的憑證授權中心</b>
 <br/>
